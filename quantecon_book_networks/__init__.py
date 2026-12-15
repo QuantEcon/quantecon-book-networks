@@ -1,7 +1,7 @@
 """
 Companion package for book-networks
 
-Website: https://github.com/quantecon/book-networks
+Website: https://networks.quantecon.org
 
 """
 
